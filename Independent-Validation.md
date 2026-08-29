@@ -1617,7 +1617,22 @@ Adversarial Review
 
 The existence of these protocols and materials is not the same as completion of the independent studies.
 
-Independent validation results remain a separate milestone.
+Independent validation results remain a separate milestone. ## E108 External Instrument Benchmark
+
+An external instrument benchmark has now been completed against the frozen USO Gold Test Set v0.1.
+
+The tested instrument supported `MENTIONED` and `CITED`. It agreed with the candidate answer key on 78 of 79 determinable state-classification comparisons.
+
+The benchmark also documented one entity-identity disagreement and quantified 115 concretely adjudicated slots outside the instrument’s supported measurement scope.
+
+E108 is evidence of external application of part of the Gold Test Set. It is not:
+
+- a completed independent human classification study;
+- a full independent implementation of USO;
+- completion of the independent-validation program;
+- validation of the protocol as a whole.
+
+See [[E108 Independent Instrument Benchmark]] for the design, results, and limitations.
 
 ---
 
