@@ -2518,8 +2518,11 @@ Gold Test Set:
 Independent Validation Protocols:
 Available
 
-Independent Validation Results:
-Pending until completed and published
+Independent Validation Program:
+In progress; no validation stage completed
+
+External Instrument Benchmark:
+E108 published; partial scope covering MENTIONED and CITED
 
 External Certification Program:
 None
