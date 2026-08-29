@@ -147,6 +147,7 @@ Completed:
 - initial conformance suite
 - Gold Test Set
 - validation protocols
+- external instrument benchmark E108 covering `MENTIONED` and `CITED`: 78 of 79 determinable comparisons agreed with the candidate answer key; scope limitations and an entity-resolution boundary were documented. See [[E108 Independent Instrument Benchmark]] for the benchmark design, results, limitations, and proposed controlled rerun.
 
 Still pending:
 
