@@ -38,7 +38,31 @@ https://github.com/miggymacster/uso-evidence-protocol/releases/tag/v0.9.5
 
 Canonical repository:
 
-https://github.com/miggymacster/uso-evidence-protocol
+https://github.com/miggymacster/uso-evidence-protocol 
+
+## Post-Release Validation Activity
+
+### E108 External Instrument Benchmark
+
+On August 24, 2026, results were published from an external instrument benchmark using the frozen **USO Gold Test Set v0.1** and **USO Evidence Protocol v0.9.5**.
+
+The independently developed instrument supported `MENTIONED` and `CITED`. It agreed with the candidate answer key on 78 of 79 determinable state-classification comparisons.
+
+The benchmark documented:
+
+- one disagreement involving name presence and entity identity;
+- 160 classifications outside the instrument’s supported scope;
+- 115 concretely adjudicated slots beyond that scope;
+- 42 `OBSERVED` signals within those 115 slots;
+- 45 slots where the answer key also returned `NOT_ESTABLISHED`.
+
+E108 is a post-release validation record. It is not a new protocol version, a change to the frozen candidate answer key, or completion of the independent-validation program.
+
+No normative specification, schema, validator, or released Gold Test artifact was changed as a result of the original E108 benchmark.
+
+**USO Evidence Protocol v0.9.5 remains the current public release.**
+
+See [[E108 Independent Instrument Benchmark]] for the complete record.
 
 ---
 
