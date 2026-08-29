@@ -50,6 +50,10 @@ The candidate package includes:
 - Gold Test Set;
 - independent validation protocols.
 
+A partial-scope external instrument benchmark, E108, has been published. It evaluated `MENTIONED` and `CITED` against the candidate answer key and produced agreement on 78 of 79 determinable state-classification comparisons.
+
+E108 does not complete the independent-validation program. See [[E108 Independent Instrument Benchmark]] for the benchmark record.
+
 Independent validation remains in progress before consideration of v1.0.
 
 USO v0.9.5 must not currently be represented as an established industry standard or scientifically proven methodology.
