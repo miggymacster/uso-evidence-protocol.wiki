@@ -2168,6 +2168,16 @@ Independent human classification results remain a separate validation milestone.
 
 The existence of the Test Set should not be confused with completion of independent Gold Test validation.
 
+A documented external instrument benchmark, E108, has now applied part of the Gold Test Set to an independently developed instrument.
+
+The instrument supported `MENTIONED` and `CITED` and agreed with the candidate answer key on 78 of 79 determinable state-classification comparisons.
+
+For the four unsupported Observation States, the instrument declined 160 classifications. The candidate answer key provided concrete adjudications for 115 of those slots, including 42 `OBSERVED` signals, while 45 remained `NOT_ESTABLISHED`.
+
+E108 does not constitute completion of the independent human classification study or validation of the Gold Test Set as a whole.
+
+See [[E108 Independent Instrument Benchmark]] for the complete benchmark record.
+
 ---
 
 # 69. Practical Rule for Reviewers
