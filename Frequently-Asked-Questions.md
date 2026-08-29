@@ -1457,11 +1457,15 @@ Then reproduce it
 
 ## Has USO completed independent validation?
 
-The current candidate release includes the infrastructure and protocols necessary for independent validation.
+No. USO has not completed its independent-validation program.
 
-The independent validation stages remain separate from the creation of those materials.
+A documented external instrument benchmark, E108, has applied part of the Gold Test Set to an independently developed instrument. Within the instrument’s supported states, `MENTIONED` and `CITED`, it agreed with the candidate answer key on 78 of 79 determinable state-classification comparisons.
 
-The project should only claim completion of a validation stage when that procedure has actually been performed and reported.
+E108 provides external benchmark evidence, but it is not a completed independent human classification study, a full independent implementation, or validation of the protocol as a whole.
+
+The project should only claim completion of a validation stage when that procedure has been fully performed and reported.
+
+See [[E108 Independent Instrument Benchmark]] for the benchmark record.
 
 ---
 
