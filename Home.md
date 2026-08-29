@@ -155,8 +155,7 @@ Still pending:
 - empirical inter-rater analysis
 - independent implementation
 - independent materiality/adversarial review
-- final v1.0 promotion decision
-- Add E108 benchmark to validation status
+- final v1.0 promotion decision 
 
 ## Contributing
 
