@@ -1617,7 +1617,9 @@ Adversarial Review
 
 The existence of these protocols and materials is not the same as completion of the independent studies.
 
-Independent validation results remain a separate milestone. ## E108 External Instrument Benchmark
+Independent validation results remain a separate milestone.
+
+## E108 External Instrument Benchmark
 
 An external instrument benchmark has now been completed against the frozen USO Gold Test Set v0.1.
 
